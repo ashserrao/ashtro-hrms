@@ -1,0 +1,10 @@
+/* scrollbar design */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 8px;
+  background: transparent;
+}
