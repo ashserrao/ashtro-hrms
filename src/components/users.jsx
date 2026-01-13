@@ -225,15 +225,15 @@ function Users() {
                   <td className="flex justify-center items-center px-6 py-4">
                     <a
                       onClick={() => navigate("/user-details")}
-                      className="font-medium text-fg-brand hover:underline"
+                      className="font-medium text-fg-brand hover:cursor-pointer"
                     >
-                      Edit
+                      <span class="material-symbols-outlined">edit</span>
                     </a>
                     <a
                       href="#"
-                      className="font-medium text-danger hover:underline ms-3"
+                      className="font-medium text-danger hover:cursor-pointer ms-3"
                     >
-                      Remove
+                      <span class="material-symbols-outlined">delete</span>
                     </a>
                   </td>
                 </tr>
